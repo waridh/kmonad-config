@@ -31,7 +31,7 @@
 )
 
 (defsrc
- a s d f j k l ;)
+ lalt a s d f j k l ; ralt)
 
 (defalias
   ameta (tap-hold-next-release 400 a lmeta)
@@ -44,5 +44,5 @@
   kctrl (tap-hold-next-release 400 k rctrl))
 
 (deflayer homerow
-@ameta @salt @dctrl @fsh @jsh @kctrl @lalt @semicolmeta
+tab @ameta @salt @dctrl @fsh @jsh @kctrl @lalt @semicolmeta bspc
 )
